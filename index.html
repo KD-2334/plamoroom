@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PlamoRoom – プラモの道具と記録を、ひとつの作業部屋に。</title>
+  <meta name="description" content="塗料・工具・消耗品・キットの在庫と、作業ノート・塗装の記録・乾燥タイマーを、大きなカードやイラストの作業部屋でまとめて管理できるiPhone・iPadアプリです。">
+  <link rel="icon" href="img/icon.jpg">
+  <link rel="apple-touch-icon" href="img/icon.jpg">
+  <link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="site-brand"><img src="img/icon.jpg" alt="" class="brand-icon" style="border-radius:22%;filter:none" width="34" height="34"><span>PlamoRoom</span></a>
+      <div class="header-right">
+        <nav aria-label="Main navigation">
+          <ul class="nav-links">
+            <li><a href="index.html" class="active" data-i18n="nav_home">ホーム</a></li><li><a href="support.html" data-i18n="nav_support">サポート</a></li><li><a href="privacy-policy.html" data-i18n="nav_privacy">プライバシーポリシー</a></li>
+          </ul>
+        </nav>
+        <div class="lang-select-wrap">
+          <select id="langSelect" class="lang-select" aria-label="Language">
+            <option value="ja">日本語</option>
+            <option value="en">English</option>
+          </select>
+          <span class="lang-select-arrow" aria-hidden="true">▼</span>
+        </div>
+        <button type="button" id="menuToggle" class="menu-toggle" aria-label="Menu" aria-expanded="false">≡</button>
+      </div>
+    </div>
+    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile navigation">
+      <a href="index.html" class="active" data-i18n="nav_home">ホーム</a><a href="support.html" data-i18n="nav_support">サポート</a><a href="privacy-policy.html" data-i18n="nav_privacy">プライバシーポリシー</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <p class="hero-eyebrow">PlamoRoom</p>
+          <h1 class="hero-title" data-i18n="hero_title">プラモの道具と記録を、
+ひとつの作業部屋に。</h1>
+          <p class="hero-desc" data-i18n="hero_desc">塗料・工具・消耗品・キットの在庫と、作業ノート・塗装の記録・乾燥タイマーを、大きなカードやイラストの作業部屋でまとめて管理できるiPhone・iPadアプリです。</p>
+          <ul class="hero-badges">
+            <li data-i18n="badge_price">無料（有料版あり）</li>
+            <li data-i18n="badge_noacct">アカウント登録不要</li>
+            <li data-i18n="badge_os">iOS 17以降・iPad対応</li>
+          </ul>
+          <div class="hero-cta-row">
+            <div class="hero-store-group">
+              <img src="img/icon.jpg" alt="PlamoRoom" class="app-icon-img app-icon-hero" width="56" height="56">
+              <span class="coming-soon" data-cta data-i18n="cta_soon">App Storeで近日公開</span>
+            </div>
+          </div>
+        </div>
+        <div class="hero-phones">
+          <div class="phone phone-back"><img src="img/room.jpg" alt="PlamoRoom" loading="lazy"></div>
+          <div class="phone phone-front"><img src="img/deck.jpg" alt="PlamoRoom" loading="lazy"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="feature-list">
+          <div class="feature-row">
+            <div class="feature-media"><div class="phone"><img src="img/deck.jpg" alt="PlamoRoom" loading="lazy"></div></div>
+            <div class="feature-text">
+              <div class="feature-num">FEATURE 01</div>
+              <h2 class="feature-title" data-i18n="f1_title">カードで選ぶデッキルーム</h2>
+              <p class="feature-body" data-i18n="f1_body">最初に開くのはデッキルーム。大きなカードを回して、積みプラや塗料、作業ノートを選びます。下の列のボタンからも、すぐに開けます。</p>
+            </div>
+          </div>
+          <div class="feature-row reverse">
+            <div class="feature-media"><div class="phone"><img src="img/room.jpg" alt="PlamoRoom" loading="lazy"></div></div>
+            <div class="feature-text">
+              <div class="feature-num">FEATURE 02</div>
+              <h2 class="feature-title" data-i18n="f2_title">イラストの作業部屋から開く</h2>
+              <p class="feature-body" data-i18n="f2_body">設定の「部屋えらび」でイラストの作業部屋にすると、壁の工具や棚、机を押して一覧を開けます。家具の模様替えもできます。</p>
+            </div>
+          </div>
+          <div class="feature-row">
+            <div class="feature-media"><div class="phone"><img src="img/paints.jpg" alt="PlamoRoom" loading="lazy"></div></div>
+            <div class="feature-text">
+              <div class="feature-num">FEATURE 03</div>
+              <h2 class="feature-title" data-i18n="f3_title">持っているか、すぐ分かる</h2>
+              <p class="feature-body" data-i18n="f3_body">塗料や工具を1枚ずつ大きなカードで見られます。「持ってる？」で探せば二重買いを防げます。塗料の残りが少なくなると、買い物メモに入ります。</p>
+            </div>
+          </div>
+          <div class="feature-row reverse">
+            <div class="feature-media"><div class="phone"><img src="img/note.jpg" alt="PlamoRoom" loading="lazy"></div></div>
+            <div class="feature-text">
+              <div class="feature-num">FEATURE 04</div>
+              <h2 class="feature-title" data-i18n="f4_title">作る時間も、そのまま記録</h2>
+              <p class="feature-body" data-i18n="f4_body">作業ノート、作業時間、塗装の記録、調色レシピ、乾燥タイマーで、作る流れを写真といっしょに残せます。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <div class="specs-grid">
+          <div class="spec-card"><p class="spec-label" data-i18n="spec_os_label">対応機種</p><p class="spec-value" data-i18n="spec_os_val">iPhone・iPad（iOS 17以降）</p></div>
+          <div class="spec-card"><p class="spec-label" data-i18n="spec_price_label">料金</p><p class="spec-value" data-i18n="spec_price_val">無料で30件まで登録できます。有料版は買い切りのアプリ内課金です（月額なし）。無料版には広告が出ます。</p></div>
+          <div class="spec-card"><p class="spec-label" data-i18n="spec_priv_label">プライバシー</p><p class="spec-value" data-i18n="spec_priv_val">アカウント登録は不要。データは端末と、あなたのiCloudだけに保存されます。</p><p class="spec-value" style="margin-top:12px;color:var(--text-muted)"><span data-i18n="spec_lang_label">言語</span>：<span data-i18n="spec_lang_val">日本語</span></p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download-section">
+      <div class="container">
+        <div class="download-box">
+          <div class="download-text">
+            <div class="download-head">
+              <img src="img/icon.jpg" alt="PlamoRoom" class="app-icon-img app-icon-bottom" width="72" height="72" loading="lazy">
+              <div>
+                <h2 class="section-heading" data-i18n="bottom_title">プラモ作りを、もっと楽しく。</h2>
+                <p class="section-lead" data-i18n="bottom_desc">道具の在庫も、作る時間も、ひとつのアプリで。</p>
+              </div>
+            </div>
+            <span class="coming-soon" data-cta data-i18n="cta_soon">App Storeで近日公開</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-title">PlamoRoom</p>
+          <ul class="footer-list">
+            <li><a href="index.html" data-i18n="nav_home">ホーム</a></li>
+            <li><a href="support.html" data-i18n="nav_support">サポート</a></li>
+            <li><a href="privacy-policy.html" data-i18n="nav_privacy">プライバシーポリシー</a></li>
+          </ul>
+        </div>
+        <div>
+          <p class="footer-title" data-i18n="footer_lang_label">アプリの言語</p>
+          <ul class="footer-list"><li data-i18n="footer_lang_val">日本語</li></ul>
+        </div>
+        <div>
+          <p class="footer-title" data-i18n="footer_apps">風雷神のほかのアプリ</p>
+          <ul class="footer-list">
+            <li><a href="../takt-time-count/" target="_blank" rel="noopener noreferrer">Takt Time Count</a></li>
+            <li><a href="../kanji-name/" target="_blank" rel="noopener noreferrer">Kanji Name</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="copyright" data-i18n="footer_copy">© 2026 Furaijin</p>
+      </div>
+      <p class="legal-note" data-i18n="legal">Apple、iPhone、iPadは、米国およびその他の国で登録されたApple Inc.の商標です。</p>
+    </div>
+  </footer>
+
+  <script src="i18n.js"></script>
+</body>
+</html>
