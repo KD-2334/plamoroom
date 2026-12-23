@@ -1,7 +1,7 @@
 /* PlamoRoom — 日本語・英語の切り替え（Cookieなし、localStorageだけ）。Takt Time Count のページと同じ作り */
 (function () {
   var SITE_CONFIG = {
-  "appStoreUrl": "",
+  "appStoreUrl": "https://apps.apple.com/app/id6850513562",
   "contactFormUrl": "https://forms.gle/AAmj7cQxFMAZPUiUA"
 };
   var SUPPORTED = ["ja", "en"];
@@ -20,7 +20,9 @@
     "badge_noacct": "アカウント登録不要",
     "badge_os": "iOS 17以降・​iPad対応",
     "cta_soon": "App Storeで​近日公開",
-    "cta_live": "App Storeで​ダウンロード",
+    "cta_live": "App Storeからダウンロード",
+    "qr_label": "iPhoneで読み取る",
+    "qr_alt": "PlamoRoomのApp StoreページのQRコード",
     "f1_title": "カードで​選ぶ​デッキルーム",
     "f1_body": "最初に​開くのは​デッキルーム。​大きな​カードを​回して、​積みプラや​塗料、​作業ノートを​選びます。​下の​列の​ボタンからも、​すぐに​開けます。",
     "f2_title": "イラストの​作業部屋から​開く",
@@ -120,6 +122,8 @@
     "badge_os": "iOS 17+ / iPad",
     "cta_soon": "Coming soon on the App Store",
     "cta_live": "Download on the App Store",
+    "qr_label": "Scan with iPhone",
+    "qr_alt": "QR code for PlamoRoom on the App Store",
     "f1_title": "Pick a card in the Deck Room",
     "f1_body": "The app opens in the Deck Room. Spin the big cards to choose your kit backlog, paints, or build notes, or jump straight there from the row of buttons at the bottom.",
     "f2_title": "Open lists from an illustrated hobby room",
@@ -235,6 +239,15 @@
       var key = nodes[i].getAttribute("data-i18n");
       if (dict[key] !== undefined) nodes[i].textContent = dict[key];
     }
+
+    /* App Storeの公式バッジとQRコードも言語に合わせる */
+    var badges = document.querySelectorAll("[data-appstore-badge]");
+    for (var b = 0; b < badges.length; b++) {
+      badges[b].setAttribute("src", "appstore-badge-" + code + ".svg");
+      badges[b].setAttribute("alt", dict.cta_live);
+    }
+    var qrs = document.querySelectorAll("[data-qr]");
+    for (var q = 0; q < qrs.length; q++) qrs[q].setAttribute("alt", dict.qr_alt);
 
     var ctas = document.querySelectorAll("[data-cta]");
     for (var j = 0; j < ctas.length; j++) {

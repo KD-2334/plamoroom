@@ -226,3 +226,11 @@ a:hover { color: var(--accent-hover); }
   .faq-badge { display: none; }
   .footer-grid { grid-template-columns: 1fr; gap: 24px; }
 }
+
+/* アプリ名を言語に合わせて切り替える */
+html:lang(ja) .n-en, html:not(:lang(ja)) .n-ja { display: none; }
+
+/* App StoreのQRコード */
+.qr-card-sm img { width: 64px; height: 64px; }
+.hero-qr-label { white-space: nowrap; max-width: none; }
+@media (max-width: 960px) { .hero-qr-label { display: none; } }
